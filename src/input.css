@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme{
+    --color-topbg: #333333;
+    --color-tophoverBg: #222222;
+    --color-ticonColor: #9b9b9b;
+    --color-navbarText: #0b103e;
+    --color-mainColor: #7c8f93;
+}
+
+.topIcon{
+    @apply hover:bg-tophoverBg text-ticonColor w-16 flex justify-center hover:text-white text-2xl border-l border-cyan-800 p-4;
+}
+.topUniceIcon{
+    @apply w-16 flex justify-center hover:text-white text-2xl border-l border-cyan-800 p-4.5 hover:bg-tophoverBg bg-amber-300 text-white;
+}
+.navBar{
+  @apply  flex justify-end w-full [&>*]:hover:text-navbarText [&>*]:font-semibold gap-4 [&>*]:cursor-pointer [&>*]:transition-all [&>*]:duration-500;
+}
+.btn{
+    @apply  text-white ring-3 ring-[#adc5ff]  p-4 rounded-full bg-gradient-to-l from-[#9098ff] to-[#5c6ac4] hover:from-[#5c6ac4] hover:to-[#9098ff] 
+               transition-all duration-300;
+}
+.cardDiv{
+    @apply h-140 w-100 flex flex-col items-center bg-white shadow-lg rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:bg-amber-100;
+}
+.teamLi{
+    @apply text-mainColor hover:text-blue-300 transition-all duration-300 cursor-pointer;
+}
+.imgDiv{
+    @apply grid grid-cols-2 w-[40%] p-4 gap-4 h-[80%] mt-20 mr-[2%];
+}
+.teamImg{
+    @apply w-full h-full object-cover block;
+}
+.inputForm{
+    @apply focus:border-blue-500 italic pb-2 border-b-2 border-mainColor outline-none;
+}
+.footerDiv{
+    @apply w-full h-110 bg-gradient-to-br from-blue-300 via-blue-400 to-indigo-500 text-white py-10 px-5 md:px-20 grid grid-cols-1 md:grid-cols-3 gap-10;
+}
